@@ -1,0 +1,7 @@
+webfonts/
+*.woff
+*.woff2
+*.ttf
+
+
+fonts/
